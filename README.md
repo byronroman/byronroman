@@ -57,8 +57,8 @@
       <img src="https://skillicons.dev/icons?i=nestjs" height="30" alt="NestJS" title="NestJS"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=nodejs" height="30" alt="Node.js" title="Node.js"/>
       &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/insomnia/insomnia-original.svg" height="30" alt="Insomnia" title="Insomnia"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=postman" height="30" alt="Postman" title="Postman"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=swagger" height="30" alt="Swagger" title="Swagger"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postman.svg" height="30" alt="Postman" title="Postman"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/swagger-dark.svg" height="30" alt="Swagger" title="Swagger"/>
     </td>
   </tr>
   <tr>
@@ -79,12 +79,12 @@
     <td>
       <img src="https://skillicons.dev/icons?i=mongodb" height="30" alt="MongoDB" title="MongoDB"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" title="MySQL"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql" height="30" alt="PostgreSQL" title="PostgreSQL"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=sqlite" height="30" alt="SQLite" title="SQLite"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postgresql-dark.svg" height="30" alt="PostgreSQL" title="PostgreSQL"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/sqlite.svg" height="30" alt="SQLite" title="SQLite"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=redis" height="30" alt="Redis" title="Redis"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=prisma" height="30" alt="Prisma" title="Prisma"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=typeorm" height="30" alt="TypeORM" title="TypeORM"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=dbeaver" height="30" alt="DBeaver" title="DBeaver"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/typeorm-dark.svg" height="30" alt="TypeORM" title="TypeORM"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/dbeaver-dark.svg" height="30" alt="DBeaver" title="DBeaver"/>
     </td>
   </tr>
   <tr>
@@ -104,9 +104,9 @@
     <td>
       <img src="https://skillicons.dev/icons?i=docker" height="30" alt="Docker" title="Docker"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=kubernetes" height="30" alt="Kubernetes" title="Kubernetes"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=podman" height="30" alt="Podman" title="Podman"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/podman-dark.svg" height="30" alt="Podman" title="Podman"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=jest" height="30" alt="Jest" title="Jest"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube" height="30" alt="SonarQube" title="SonarQube"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/sonarqube-dark.svg" height="30" alt="SonarQube" title="SonarQube"/>
       &nbsp;<img src="https://cdn.simpleicons.org/opensearch/005EB8" height="30" alt="OpenSearch" title="OpenSearch"/>
     </td>
   </tr>
@@ -116,9 +116,9 @@
       <img src="https://skillicons.dev/icons?i=git" height="30" alt="Git" title="Git"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=github" height="30" alt="GitHub" title="GitHub"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=gitlab" height="30" alt="GitLab" title="GitLab"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=jira" height="30" alt="Jira" title="Jira"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/jira-dark.svg" height="30" alt="Jira" title="Jira"/>
       &nbsp;<img src="https://skillicons.dev/icons?i=npm" height="30" alt="npm" title="npm"/>
-      &nbsp;<img src="https://go-skill-icons.vercel.app/api/icons?i=pnpm" height="30" alt="pnpm" title="pnpm"/>
+      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/pnpm-dark.svg" height="30" alt="pnpm" title="pnpm"/>
     </td>
   </tr>
 </table>
