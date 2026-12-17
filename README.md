@@ -91,19 +91,35 @@
 
 ## 🏆 Highlights & Recognitions
 
-- **AWS Certified Cloud Practitioner** – Amazon Web Services.
-- **2nd Place – AWS DeepRacer Community Day Chile** – Autonomous racing challenge.
-- **BuenVerbo – Top 100, All In Chile (Duoc UC)** – Recognized among the Top 100 projects in Duoc UC's innovation competition.
-- **Technical Mentor – Mujeres x Talento Digital 2026** – Mentoring and knowledge sharing.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AWS Certified Cloud Practitioner</strong><br/>
+      Amazon Web Services.
+    </td>
+    <td width="50%" valign="top">
+      <strong>2nd Place – AWS DeepRacer Community Day Chile</strong><br/>
+      Autonomous racing challenge.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>BuenVerbo – Top 100, All In Chile (Duoc UC)</strong><br/>
+      Recognized among the Top 100 projects in Duoc UC's innovation competition.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Technical Mentor – Mujeres x Talento Digital 2026</strong><br/>
+      Mentoring and knowledge sharing.
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/byroman/details/certifications/" title="Certifications and more on LinkedIn">
     <img src="https://skillicons.dev/icons?i=linkedin" height="20" alt="LinkedIn"/>
+    <strong>Certifications &amp; more on LinkedIn</strong>
   </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/byroman/details/certifications/" title="Certifications and more on LinkedIn">Certifications &amp; more on LinkedIn</a>
 </p>
-
 ---
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8e2de2&height=100&section=footer" alt="Purple footer banner"/>
