@@ -53,7 +53,7 @@ Full-stack development in the financial sector, focused on banking integrations 
 
 ## 🏆 Highlights & Recognitions
 
-- <img src="assets/aws-cloud-practitioner.png" width="42" alt=""/> **AWS Certified Cloud Practitioner** · Cloud fundamentals certification. [Verify credential](https://www.credly.com/badges/e8ff8220-5bcb-4816-aa6b-6790bae3875c)
+- 🏅 **AWS Certified Cloud Practitioner** · Cloud fundamentals certification. [Verify credential](https://www.credly.com/badges/e8ff8220-5bcb-4816-aa6b-6790bae3875c)
 - 🏎️ **2nd place · AWS DeepRacer Community Day Chile** · My team placed second after winning the trial race. [View honor](https://www.linkedin.com/in/byroman/details/honors/)
 - 🚀 **BuenVerbo · All In Chile 2023** · Selected among 100 projects out of 1,358 nationwide; presented our educational app at the first bootcamp. [Watch pitch](https://www.linkedin.com/feed/update/urn:li:activity:7120030697850843136/)
 - 💜 **Mentor · Mujeres x Talento Digital 2026** · Shared knowledge and experiences in a program supported by Talento Digital para Chile and IBM. [View post](https://www.linkedin.com/feed/update/urn:li:activity:7537130559404158976/)

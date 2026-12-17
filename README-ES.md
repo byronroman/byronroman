@@ -53,7 +53,7 @@ Desarrollo full stack en el sector financiero, con foco en integraciones bancari
 
 ## 🏆 Logros y reconocimientos
 
-- <img src="assets/aws-cloud-practitioner.png" width="42" alt=""/> **AWS Certified Cloud Practitioner** · Certificación en fundamentos de la nube. [Verificar credencial](https://www.credly.com/badges/e8ff8220-5bcb-4816-aa6b-6790bae3875c)
+- 🏅 **AWS Certified Cloud Practitioner** · Certificación en fundamentos de la nube. [Verificar credencial](https://www.credly.com/badges/e8ff8220-5bcb-4816-aa6b-6790bae3875c)
 - 🏎️ **2.º lugar · AWS DeepRacer Community Day Chile** · Mi equipo obtuvo el segundo lugar tras ganar la carrera de prueba. [Ver reconocimiento](https://www.linkedin.com/in/byroman/details/honors/)
 - 🚀 **BuenVerbo · All In Chile 2023** · Seleccionados entre 100 proyectos de 1.358 a nivel nacional; presentamos nuestra app educativa en el primer bootcamp. [Ver pitch](https://www.linkedin.com/feed/update/urn:li:activity:7120030697850843136/)
 - 💜 **Mentor · Mujeres x Talento Digital 2026** · Compartí conocimientos y experiencias en un programa apoyado por Talento Digital para Chile e IBM. [Ver publicación](https://www.linkedin.com/feed/update/urn:li:activity:7537130559404158976/)
