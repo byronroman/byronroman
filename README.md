@@ -52,74 +52,22 @@
 
 <table width="100%">
   <tr>
-    <td width="20%"><strong>Backend & APIs</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nestjs" height="30" alt="NestJS" title="NestJS"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=nodejs" height="30" alt="Node.js" title="Node.js"/>
-      &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/insomnia/insomnia-original.svg" height="30" alt="Insomnia" title="Insomnia"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postman.svg" height="30" alt="Postman" title="Postman"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/swagger-dark.svg" height="30" alt="Swagger" title="Swagger"/>
-    </td>
+    <td width="15%"><strong>Backend &amp; APIs</strong></td>
+    <td width="35%"><img src="https://skillicons.dev/icons?i=nestjs" height="30" alt="NestJS" title="NestJS"/>&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" height="30" alt="Node.js" title="Node.js"/>&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/insomnia/insomnia-original.svg" height="30" alt="Insomnia" title="Insomnia"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postman.svg" height="30" alt="Postman" title="Postman"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/swagger-dark.svg" height="30" alt="Swagger" title="Swagger"/></td>
+    <td width="18%"><strong>AWS &amp; Cloud</strong></td>
+    <td width="32%"><img src="https://skillicons.dev/icons?i=aws" height="30" alt="AWS" title="Amazon Web Services"/>&nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Security-Identity-Compliance/32/Arch_Amazon-Cognito_32.svg" height="30" alt="Amazon Cognito" title="Amazon Cognito"/>&nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_App-Integration/32/Arch_Amazon-Simple-Queue-Service_32.svg" height="30" alt="Amazon SQS" title="Amazon SQS"/>&nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Compute/32/Arch_Amazon-EC2_32.svg" height="30" alt="Amazon EC2" title="Amazon EC2"/>&nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Storage/32/Arch_Amazon-Simple-Storage-Service_32.svg" height="30" alt="Amazon S3" title="Amazon S3"/>&nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Management-Governance/32/Arch_Amazon-CloudWatch_32.svg" height="30" alt="Amazon CloudWatch" title="Amazon CloudWatch"/>&nbsp;<img src="https://skillicons.dev/icons?i=firebase" height="30" alt="Firebase" title="Firebase"/></td>
   </tr>
   <tr>
-    <td><strong>Frontend & Design</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=angular" height="30" alt="Angular" title="Angular"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=react" height="30" alt="React" title="React"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=ts" height="30" alt="TypeScript" title="TypeScript"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=html" height="30" alt="HTML5" title="HTML5"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=css" height="30" alt="CSS3" title="CSS3"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=sass" height="30" alt="Sass" title="Sass"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=bootstrap" height="30" alt="Bootstrap" title="Bootstrap"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=figma" height="30" alt="Figma" title="Figma"/>
-    </td>
+    <td width="15%"><strong>Frontend &amp; Design</strong></td>
+    <td width="35%"><img src="https://skillicons.dev/icons?i=angular" height="30" alt="Angular" title="Angular"/>&nbsp;<img src="https://skillicons.dev/icons?i=react" height="30" alt="React" title="React"/>&nbsp;<img src="https://skillicons.dev/icons?i=ts" height="30" alt="TypeScript" title="TypeScript"/>&nbsp;<img src="https://skillicons.dev/icons?i=html" height="30" alt="HTML5" title="HTML5"/>&nbsp;<img src="https://skillicons.dev/icons?i=css" height="30" alt="CSS3" title="CSS3"/>&nbsp;<img src="https://skillicons.dev/icons?i=sass" height="30" alt="Sass" title="Sass"/>&nbsp;<img src="https://skillicons.dev/icons?i=bootstrap" height="30" alt="Bootstrap" title="Bootstrap"/>&nbsp;<img src="https://skillicons.dev/icons?i=figma" height="30" alt="Figma" title="Figma"/></td>
+    <td width="15%"><strong>DevOps &amp; Quality</strong></td>
+    <td width="35%"><img src="https://skillicons.dev/icons?i=docker" height="30" alt="Docker" title="Docker"/>&nbsp;<img src="https://skillicons.dev/icons?i=kubernetes" height="30" alt="Kubernetes" title="Kubernetes"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/podman-dark.svg" height="30" alt="Podman" title="Podman"/>&nbsp;<img src="https://skillicons.dev/icons?i=jest" height="30" alt="Jest" title="Jest"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/sonarqube-dark.svg" height="30" alt="SonarQube" title="SonarQube"/>&nbsp;<img src="https://cdn.simpleicons.org/opensearch/005EB8" height="30" alt="OpenSearch" title="OpenSearch"/></td>
   </tr>
   <tr>
-    <td><strong>Databases & ORM</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mongodb" height="30" alt="MongoDB" title="MongoDB"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" title="MySQL"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postgresql-dark.svg" height="30" alt="PostgreSQL" title="PostgreSQL"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/sqlite.svg" height="30" alt="SQLite" title="SQLite"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=redis" height="30" alt="Redis" title="Redis"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=prisma" height="30" alt="Prisma" title="Prisma"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/typeorm-dark.svg" height="30" alt="TypeORM" title="TypeORM"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/dbeaver-dark.svg" height="30" alt="DBeaver" title="DBeaver"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>AWS & Cloud</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=aws" height="30" alt="AWS" title="Amazon Web Services"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Security-Identity-Compliance/32/Arch_Amazon-Cognito_32.svg" height="30" alt="Amazon Cognito" title="Amazon Cognito"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_App-Integration/32/Arch_Amazon-Simple-Queue-Service_32.svg" height="30" alt="Amazon SQS" title="Amazon SQS"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Compute/32/Arch_Amazon-EC2_32.svg" height="30" alt="Amazon EC2" title="Amazon EC2"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Storage/32/Arch_Amazon-Simple-Storage-Service_32.svg" height="30" alt="Amazon S3" title="Amazon S3"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/icacho-dev/aws-architecture-icons/main/Architecture-Service-Icons_02072025/Arch_Management-Governance/32/Arch_Amazon-CloudWatch_32.svg" height="30" alt="Amazon CloudWatch" title="Amazon CloudWatch"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=firebase" height="30" alt="Firebase" title="Firebase"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & Quality</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker" height="30" alt="Docker" title="Docker"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=kubernetes" height="30" alt="Kubernetes" title="Kubernetes"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/podman-dark.svg" height="30" alt="Podman" title="Podman"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=jest" height="30" alt="Jest" title="Jest"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/sonarqube-dark.svg" height="30" alt="SonarQube" title="SonarQube"/>
-      &nbsp;<img src="https://cdn.simpleicons.org/opensearch/005EB8" height="30" alt="OpenSearch" title="OpenSearch"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Tools & Version Control</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git" height="30" alt="Git" title="Git"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=github" height="30" alt="GitHub" title="GitHub"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=gitlab" height="30" alt="GitLab" title="GitLab"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/jira-dark.svg" height="30" alt="Jira" title="Jira"/>
-      &nbsp;<img src="https://skillicons.dev/icons?i=npm" height="30" alt="npm" title="npm"/>
-      &nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/pnpm-dark.svg" height="30" alt="pnpm" title="pnpm"/>
-    </td>
+    <td width="15%"><strong>Databases &amp; ORM</strong></td>
+    <td width="35%"><img src="https://skillicons.dev/icons?i=mongodb" height="30" alt="MongoDB" title="MongoDB"/>&nbsp;<img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" title="MySQL"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/postgresql-dark.svg" height="30" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/sqlite.svg" height="30" alt="SQLite" title="SQLite"/>&nbsp;<img src="https://skillicons.dev/icons?i=redis" height="30" alt="Redis" title="Redis"/>&nbsp;<img src="https://skillicons.dev/icons?i=prisma" height="30" alt="Prisma" title="Prisma"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/typeorm-dark.svg" height="30" alt="TypeORM" title="TypeORM"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/dbeaver-dark.svg" height="30" alt="DBeaver" title="DBeaver"/></td>
+    <td width="18%"><strong>Tools &amp; Version Control</strong></td>
+    <td width="32%"><img src="https://skillicons.dev/icons?i=git" height="30" alt="Git" title="Git"/>&nbsp;<img src="https://skillicons.dev/icons?i=github" height="30" alt="GitHub" title="GitHub"/>&nbsp;<img src="https://skillicons.dev/icons?i=gitlab" height="30" alt="GitLab" title="GitLab"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/jira-dark.svg" height="30" alt="Jira" title="Jira"/>&nbsp;<img src="https://skillicons.dev/icons?i=npm" height="30" alt="npm" title="npm"/>&nbsp;<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/pnpm-dark.svg" height="30" alt="pnpm" title="pnpm"/></td>
   </tr>
 </table>
 
