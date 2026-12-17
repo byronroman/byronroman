@@ -1,3 +1,12 @@
+
+
+
+
+
+
+
+
+
 <!-- HEADER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=blur&color=8e2de2&height=120&text=Hi,%20I'm%20Byron%20Rom%C3%A1n!&fontColor=ffffff&fontSize=45" alt="Hi, I'm Byron Román"/>
 
@@ -53,16 +62,19 @@ Full-stack development in the financial sector, focused on banking integrations 
 
 ## 🏆 Highlights & Recognitions
 
-- 🏅 **AWS Certified Cloud Practitioner** · Cloud fundamentals certification. [Verify credential](https://www.credly.com/badges/e8ff8220-5bcb-4816-aa6b-6790bae3875c)
-- 🏎️ **2nd place · AWS DeepRacer Community Day Chile** · My team placed second after winning the trial race. [View honor](https://www.linkedin.com/in/byroman/details/honors/)
-- 🚀 **BuenVerbo · All In Chile 2023** · Selected among 100 projects out of 1,358 nationwide; presented our educational app at the first bootcamp. [Watch pitch](https://www.linkedin.com/feed/update/urn:li:activity:7120030697850843136/)
-- 💜 **Mentor · Mujeres x Talento Digital 2026** · Shared knowledge and experiences in a program supported by Talento Digital para Chile and IBM. [View post](https://www.linkedin.com/feed/update/urn:li:activity:7537130559404158976/)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><a href="https://www.credly.com/badges/e8ff8220-5bcb-4816-aa6b-6790bae3875c"><img src="https://github.com/user-attachments/assets/1f8fb8a0-40d9-4b9c-a80c-e6672ee59446" width="100%" alt="AWS Certified Cloud Practitioner, February 2026. Cloud fundamentals, security, and AWS services."/></a></td>
+    <td width="50%" valign="top"><a href="https://www.linkedin.com/in/byroman/details/honors/"><img src="https://github.com/user-attachments/assets/4a72bd04-8f4e-47ce-a7c4-aabb5b9f9a75" width="100%" alt="AWS DeepRacer Community Day Chile, second place in team competition. We applied reinforcement learning to autonomous driving and won the trial race."/></a><br/><a href="https://www.linkedin.com/in/byroman/details/honors/"><img src="https://github.com/user-attachments/assets/44a100a8-23a2-4509-95a0-38e08b16cea6" width="50%" alt="Recognition"/></a><a href="https://www.youtube.com/watch?v=HduBH-npNQ8"><img src="https://github.com/user-attachments/assets/11d7b0cd-bcb8-4a7e-9adf-3403c9130acc" width="50%" alt="Watch video"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7120030697850843136/"><img src="https://github.com/user-attachments/assets/71bed2d7-d5ac-479a-8e2a-c25d1d647be1" width="100%" alt="BuenVerbo, All In Chile 2023, 100 of 1,358 projects selected. We created a gamified app to help learners practice spelling interactively."/></a></td>
+    <td width="50%" valign="top"><a href="https://www.acreditta.com/credential/30d463b4-d990-4470-ac1e-1490c9b7dcd0?resource=30d463b4-d990-4470-ac1e-1490c9b7dcd0&amp;resource_type=badge"><img src="https://github.com/user-attachments/assets/9721334c-39e2-4b1c-93ea-29c4c51fdde2" width="100%" alt="Mentor in Mujeres x Talento Digital 2026. I shared my experience in tech to support a participant’s career transition and development."/></a><br/><a href="https://www.acreditta.com/credential/30d463b4-d990-4470-ac1e-1490c9b7dcd0?resource=30d463b4-d990-4470-ac1e-1490c9b7dcd0&amp;resource_type=badge"><img src="https://github.com/user-attachments/assets/5fcc61f5-e405-4a4b-a71b-2512e5f27271" width="33.33%" alt="Credential"/></a><a href="https://talentodigitalparachile.cl/mentorias-mujeres-x-2026/"><img src="https://github.com/user-attachments/assets/770a6e50-c464-4f28-bc13-6b282cd40617" width="33.33%" alt="Program"/></a><a href="https://www.linkedin.com/feed/update/urn:li:activity:7537130559404158976/"><img src="https://github.com/user-attachments/assets/c750edb4-3f07-4214-8c42-9f8f57df36ec" width="33.33%" alt="My experience"/></a></td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/byroman/details/certifications/" title="Certifications and more on LinkedIn">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="20" alt="LinkedIn"/>
-    <strong>Certifications &amp; more on LinkedIn</strong>
-  </a>
+  <a href="https://www.linkedin.com/in/byroman/details/certifications/" title="Certifications and more on LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"/>&nbsp;<img src="https://img.shields.io/badge/Certifications%20%26%20more-0A66C2?style=for-the-badge" alt="Certifications and more on LinkedIn" height="28"/></a>
 </p>
 
 ---
