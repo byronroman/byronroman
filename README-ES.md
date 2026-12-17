@@ -1,53 +1,17 @@
-<!-- BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&color=8e2de2&height=120&text=%C2%A1Hola,%20soy%20Byron%20Rom%C3%A1n!&fontColor=ffffff&fontSize=45" alt="¡Hola, soy Byron Román!"/>
-
-<p align="center"><strong>Ingeniero de Software en IBM</strong></p>
-
-<!-- CONTACTO -->
+<!-- PERFIL -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/byroman/" title="LinkedIn">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="38" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://docs.google.com/document/d/1iMW-DzfPvhPe4ImXrYLycyhmBPt1D6zM/edit?usp=sharing" title="Mi currículum">
-    <img src="https://img.icons8.com/plasticine/100/000000/resume.png" height="38" alt="Currículum"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:by.romana3@gmail.com" title="Correo electrónico">
-    <img src="https://skillicons.dev/icons?i=gmail" height="38" alt="Correo electrónico"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/byronroman/byronroman/blob/main/README.md">
-    <img src="https://img.shields.io/badge/View%20in%20English-000?style=for-the-badge&logo=bookstack&logoColor=white" alt="View in English"/>
-  </a>
+  <img src="https://github.com/user-attachments/assets/3239d5d8-601c-4836-91bd-a4672be14997" width="100%" alt="¡Hola, soy Byron Román! Desarrollador Fullstack en IBM. Septiembre 2024 – Actualidad, Santiago, Chile. Titulado de Ingeniería en Informática con mención en Ciencias de Datos – Duoc UC. Desarrollo software para el sector financiero, con foco en integraciones bancarias, microservicios y servicios cloud. NestJS, Angular, AWS."/>
 </p>
 
----
-
-## 👋 Sobre mí
-
-<table>
-  <tr>
-    <td width="68%" valign="middle">
-      <p>Soy Ingeniero en Informática titulado de <strong>Duoc UC</strong>, con mención en Ciencias de Datos, y actualmente trabajo como Ingeniero de Software en IBM.</p>
-      <p>Mi experiencia abarca el desarrollo frontend y backend, principalmente con Angular, React, NestJS y TypeScript.</p>
-      <p>Me interesan la arquitectura de software, la tecnología financiera, los servicios cloud y el desarrollo de aplicaciones Full Stack.</p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="https://media.tenor.com/8hfmcs2bibwAAAAM/super-hero-gohan.gif" width="230" alt="Gohan programando de Dragon Ball" title="Gohan programando"/>
-    </td>
-  </tr>
-</table>
-
----
-
-## 💼 Experiencia profesional
-
-**Ingeniero de Software · IBM**\
-*Septiembre de 2024 – Actualidad · 📍 Santiago, Chile*\
-Desarrollo full stack en el sector financiero, con foco en integraciones bancarias y microservicios.
-
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2RwdzZyNzZxbTRodDJ4MndkejV1cWJla3Qya2Rhc2xwZnVmajV1ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/4T1C5WDMjg8u9sbgcT/giphy.gif" width="120" alt="¡Hola, soy parte de IBM!" title="¡Hola, soy parte de IBM!"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/byroman/" title="LinkedIn"><img src="https://github.com/user-attachments/assets/0f7bd971-29e5-46df-887c-9f0bfd569d06" height="38" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://docs.google.com/document/d/1iMW-DzfPvhPe4ImXrYLycyhmBPt1D6zM/edit?usp=sharing" title="Currículum"><img src="https://github.com/user-attachments/assets/be99d0bd-8a5d-4c4d-ad58-b120f460b125" height="38" alt="Currículum"/></a>
+  &nbsp;
+  <a href="mailto:by.romana3@gmail.com" title="Correo"><img src="https://github.com/user-attachments/assets/6b153183-1610-4e93-bddb-a29745191acf" height="38" alt="Correo"/></a>
+  &nbsp;
+  <a href="https://github.com/byronroman/byronroman/blob/main/README.md" title="Ver en inglés"><img src="https://github.com/user-attachments/assets/71f3024f-07bc-41dd-aca5-f7eff7b863f6" height="38" alt="Ver en inglés"/></a>
+</p>
 
 ---
 
