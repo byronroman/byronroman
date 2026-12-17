@@ -75,16 +75,18 @@
 
 ## 💼 Professional Experience
 
-### Software Engineer · IBM
-
-<p><strong>September 2024 – Present</strong> · Chile</p>
-
-Full-stack development in the financial sector, focused on banking integrations and microservices.
-
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2RwdzZyNzZxbTRodDJ4MndkejV1cWJla3Qya2Rhc2xwZnVmajV1ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/4T1C5WDMjg8u9sbgcT/giphy.gif" width="280" alt="Hello, I'm an IBMer!" title="Hello, I'm an IBMer!"/>
-</p>
-
+<table width="100%">
+  <tr>
+    <td width="76%" valign="middle">
+      <strong>Software Engineer · IBM</strong><br/>
+      <strong>September 2024 – Present · Chile</strong><br/>
+      Full-stack development in the financial sector, focused on banking integrations and microservices.
+    </td>
+    <td width="24%" align="center" valign="middle">
+      <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2RwdzZyNzZxbTRodDJ4MndkejV1cWJla3Qya2Rhc2xwZnVmajV1ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/4T1C5WDMjg8u9sbgcT/giphy.gif" width="150" alt="Hello, I'm an IBMer!" title="Hello, I'm an IBMer!"/>
+    </td>
+  </tr>
+</table>
 ---
 
 ## 🏆 Highlights & Recognitions
