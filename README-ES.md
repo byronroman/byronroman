@@ -103,6 +103,4 @@
   </a>
 </p>
 
----
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8e2de2&height=100&section=footer" alt="Banner morado inferior"/>
